@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-12-07",
+  "max_current_age_days": 14,
+  "prior": {
+    "programme": "Fictional Museum Club",
+    "market": "Singapore",
+    "segment": "standard adult membership",
+    "metric": "annual fee",
+    "unit": "SGD",
+    "basis": "standard annual fee, tax inclusive, no introductory discount",
+    "value": "60",
+    "observed_on": "2026-11-01",
+    "effective_on": null,
+    "source_ref": "fictional fixture A",
+    "evidence_excerpt": "Annual fee S$60 (fictional)",
+    "status": "fictional",
+    "checked_snapshot_sha256": "b84a3e989d85c8cce5ab0da56547749653f60b5e151567f64d9ed41a9ff6de3c"
+  },
+  "current": {
+    "programme": "Fictional Museum Club",
+    "market": "Singapore",
+    "segment": "standard adult membership",
+    "metric": "annual fee",
+    "unit": "SGD",
+    "basis": "standard annual fee, tax inclusive, no introductory discount",
+    "value": "45",
+    "observed_on": "2026-12-05",
+    "effective_on": null,
+    "source_ref": "fictional fixture B",
+    "evidence_excerpt": "Annual fee S$45 (fictional)",
+    "status": "fictional",
+    "checked_snapshot_sha256": "ba000f358ede65a25fd1dc25a878d0ccb235683086d04251ddbe8012a8ef70ce"
+  }
+}

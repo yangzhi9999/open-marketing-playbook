@@ -1,0 +1,11 @@
+# Business context | blank onboarding worksheet
+- Business and approved scope:
+- Customer types and programme proposition:
+- Current mechanics, entitlements and lifecycle:
+- Objective and primary metric definition:
+- Currency, reporting horizon and comparison period:
+- Aggregate KPI table (value, numerator, denominator, period, source, freshness):
+- Margin, reward cost, budget and operational constraints:
+- Decision owner and allowed actions (advisory only by default):
+- Unknowns and unresolved decisions:
+- Optional market intelligence decision, approved public sources/surfaces, markets, comparability basis and freshness requirement (no monitoring authority):

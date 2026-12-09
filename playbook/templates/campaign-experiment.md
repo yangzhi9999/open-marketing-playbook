@@ -1,0 +1,11 @@
+# Campaign and experiment brief | Draft
+- Objective / hypothesis / owner:
+- Eligible cohort, trigger, exclusions, suppression, consent checks:
+- Offer, terms, dates/timezone, channels, asset references:
+- Assignment unit, treatment, comparator, sample size approach:
+- Primary metric, observation window and minimum worthwhile effect:
+- Commercial baseline, modelled scenario difference, downside, budget and cost guardrails:
+- Total incremental investment and cost breakdown if reporting ROI. Use a positive, supportable amount and list each cost once.
+- QA checks, negative cases, approval and rollback:
+- Actual results and costs (leave blank before execution):
+- Decision, uncertainty and follow-up:

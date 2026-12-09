@@ -1,0 +1,30 @@
+{
+  "currency": "SGD",
+  "horizon": "12 months",
+  "baseline": {
+    "sales": "500000.00",
+    "gross_contribution": "150000.00",
+    "reward_cost": "0.00",
+    "fee_contribution": "0.00",
+    "other_costs": "2000.00",
+    "net_contribution": "148000.00"
+  },
+  "proposed": {
+    "sales": "550000.00",
+    "gross_contribution": "165000.00",
+    "reward_cost": "22000.00",
+    "fee_contribution": "0.00",
+    "other_costs": "5000.00",
+    "net_contribution": "138000.00"
+  },
+  "scenario_difference": "-10000.00",
+  "break_even": {
+    "slope": "positive",
+    "status": "threshold_within_bounds",
+    "threshold_active_share_exact": "153/260",
+    "qualifying_direction": "at_or_above"
+  },
+  "warnings": [],
+  "rounding": "Amounts are rounded independently for display. Net and difference use unrounded amounts.",
+  "status": "scenario_not_forecast"
+}

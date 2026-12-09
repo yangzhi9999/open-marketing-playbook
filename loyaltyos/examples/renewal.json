@@ -1,0 +1,26 @@
+{
+  "metric": "Renewal rate",
+  "as_of": "2026-12-07",
+  "prior": {
+    "numerator": 120,
+    "denominator": 200,
+    "definition_version": "renewal-v1",
+    "cohort_rule": "eligible contracts due, full grace-period observed",
+    "start": "2026-10-01",
+    "end": "2026-10-28",
+    "mature": true,
+    "follow_up_days": 7,
+    "data_through": "2026-12-07"
+  },
+  "current": {
+    "numerator": 100,
+    "denominator": 200,
+    "definition_version": "renewal-v1",
+    "cohort_rule": "eligible contracts due, full grace-period observed",
+    "start": "2026-10-29",
+    "end": "2026-11-25",
+    "mature": true,
+    "follow_up_days": 7,
+    "data_through": "2026-12-07"
+  }
+}

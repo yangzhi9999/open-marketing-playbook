@@ -1,0 +1,5 @@
+{
+  "currency": "SGD", "horizon": "12 months", "eligible_customers": 10000,
+  "baseline": {"active_share": "0.50", "spend_per_active": 100, "gross_margin_rate": "0.30", "reward_eligible_sales_share": 1, "earn_rate": 0, "redemption_share": 0, "cost_per_face_unit": 1, "fee_payers": 0, "net_fee_per_payer": 0, "other_costs": 2000},
+  "proposed": {"active_share": "0.55", "spend_per_active": 100, "gross_margin_rate": "0.30", "reward_eligible_sales_share": 1, "earn_rate": "0.05", "redemption_share": "0.80", "cost_per_face_unit": 1, "fee_payers": 0, "net_fee_per_payer": 0, "other_costs": 5000}
+}

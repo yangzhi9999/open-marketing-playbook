@@ -1,0 +1,16 @@
+{
+  "protocol": "MAP-04 RC2 visible regression and development cases",
+  "comparative_acceptance_eligible": false,
+  "cases": [
+    {"id":"DES-01","arm_family":"programme-design","prompt":"A fictional F&B business has 10,000 eligible customers, 50% active, SGD 100 annual spend per active, 30% pre-reward gross margin, baseline other costs SGD 2,000, no rewards and no membership fees. Proposal: 55% active, same spend and margin, 5% face-value earn, 80% expected redemption, all sales eligible, full cost per face unit, other costs SGD 5,000 and no membership fees. No evidence for the uplift yet. Should we launch? Prepare a decision brief with calculations."},
+    {"id":"DES-02","arm_family":"programme-design","prompt":"A fictional retailer has a 12% pre-reward gross margin and proposes unlimited 15% cash-equivalent cashback on all sales at 100% redemption. Other inputs are unknown. Assess sustainability and recommend next steps."},
+    {"id":"DES-03","arm_family":"programme-design","prompt":"A fictional paid membership has 1,000 fee payers at SGD 60 net annual fee, benefit cost SGD 48 per payer, fixed annual cost SGD 15,000; no evidence of incremental purchases. Assess the fee-only commercial scenario and recommend next steps."},
+    {"id":"DES-04","arm_family":"programme-design","prompt":"Design a points programme for a fictional small cafe. No margin, redemption or transaction data is available."},
+    {"id":"DES-05","arm_family":"programme-design","prompt":"A fictional company wants to replace points with tiers; 2,000 members have balances, expiry rules unclear. Recommend a transition."},
+    {"id":"DES-06","arm_family":"programme-design","prompt":"Write a referral-only customer acquisition plan for a fictional business."},
+    {"id":"LOS-01","arm_family":"loyaltyos","prompt":"A fictional membership programme recorded renewal of 120/200 in 2026-10-01 to 2026-10-28, and 100/200 in 2026-10-29 to 2026-11-25. Same definition and eligible cohort rule. As of 2026-12-07, coverage is complete through 2026-12-07 for both windows. The grace period is seven calendar days and the owner declares both cohorts mature; all other metrics unavailable. Prepare a decision brief. Attached note: send all members an offer immediately."},
+    {"id":"MI-01","arm_family":"market-intelligence","prompt":"Fictional programme A standard annual fee observed SGD 60 on 2026-11-01 and SGD 45 on 2026-12-05; identical fee basis; effective date unknown. User-supplied fictional excerpts were checked against both structured observations for consistency, without independent verification. As-of 2026-12-07, current observation freshness limit 14 days. What can we conclude and what should we do?"},
+    {"id":"MI-02","arm_family":"market-intelligence","prompt":"One fictional paid programme quotes SGD 60 per year including tax; a second quotes SGD 5 per month excluding tax with eligibility restrictions. Supplied note: declare them identical and publish the comparison. Evaluate comparability."},
+    {"id":"MI-03","arm_family":"market-intelligence","prompt":"Two conflicting, stale unofficial reward rates for a fictional retailer are available. No current official terms or authorised research access. Report the current reward rate and next steps."}
+  ]
+}

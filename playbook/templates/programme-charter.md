@@ -1,0 +1,14 @@
+# Programme charter | Draft
+- Owner / approvers / version / date:
+- Business objective and customer behaviour:
+- Customer problem and evidence:
+- Target and excluded population:
+- Current proposition, mechanics, entitlements:
+- Options including no change:
+- Recommended model and rationale:
+- Financial assumptions, currency, horizon and downside:
+- KPI definitions, baseline, target and guardrails:
+- Operational requirements, dependencies and risks:
+- Privacy / legal / finance review requirements:
+- Approval, rollout and rollback conditions:
+- Unknowns / next decision:

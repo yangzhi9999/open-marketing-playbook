@@ -1,0 +1,29 @@
+{
+  "status": "observed_difference_only",
+  "reasons": [],
+  "warnings": [
+    "prior_observation_historical",
+    "intervening_changes_unknown"
+  ],
+  "difference": "-15",
+  "unit": "SGD",
+  "evidence_consistency": "supplied_check_matches_snapshot",
+  "source_verification": "not_performed",
+  "effective_change_confirmed": false,
+  "as_of": "2026-12-07",
+  "max_current_age_days": 14,
+  "prior": {
+    "observed_on": "2026-11-01",
+    "effective_on": null,
+    "source_ref_sha256": "00c53b2ede8e34f5e7e2493606833c3da622ae6c7437255e9fd7b8b07b5939f5",
+    "snapshot_sha256": "b84a3e989d85c8cce5ab0da56547749653f60b5e151567f64d9ed41a9ff6de3c",
+    "status": "fictional"
+  },
+  "current": {
+    "observed_on": "2026-12-05",
+    "effective_on": null,
+    "source_ref_sha256": "fdf0d0e46ee798076513b731f1534e65412ba851879fbabbfd3d265e852b2d8d",
+    "snapshot_sha256": "ba000f358ede65a25fd1dc25a878d0ccb235683086d04251ddbe8012a8ef70ce",
+    "status": "fictional"
+  }
+}
