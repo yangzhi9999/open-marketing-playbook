@@ -1,0 +1,68 @@
+name: Verify
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# A new commit on a pull request cancels the older run. Every commit on main
+# gets its own group, so none of them is cancelled or skipped.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  verify:
+    name: Verify (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        # 3.9 is the minimum that README.md documents.
+        python-version: ['3.9', '3.13']
+    steps:
+      - name: Check out the repository
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      # Runs before any repository code, so it sees the tree as committed.
+      - name: Check file checksums
+        run: |
+          shasum -a 256 --strict -c SHA256SUMS || {
+            echo "::error file=SHA256SUMS::Checksum check failed. See the FAILED or WARNING lines above. If a file change is intentional, update its line in SHA256SUMS in the same pull request."
+            exit 1
+          }
+
+      - name: Set up Python
+        id: python
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      # The checks below run even if an earlier check failed, so that one run
+      # reports every problem.
+      - name: Run regression tests
+        if: ${{ !cancelled() && steps.python.outcome == 'success' }}
+        # Before Python 3.12, unittest exits 0 when it finds no tests, so the
+        # step also requires a non-zero count in the summary line.
+        run: |
+          set -o pipefail
+          log="$(mktemp)"
+          status=0
+          python3 -I -B -m unittest discover -s evaluations -p 'test_*.py' 2>&1 | tee "$log" || status=$?
+          if ! grep -Eq '^Ran [1-9][0-9]* tests? in ' "$log"; then
+            echo "::error::No tests ran. Check that evaluations/ contains test_*.py files with test cases."
+            exit 1
+          fi
+          exit "$status"
+
+      - name: Check skill copies match
+        if: ${{ !cancelled() && steps.python.outcome == 'success' }}
+        run: python3 -I -B tools/check_skill_copies.py
