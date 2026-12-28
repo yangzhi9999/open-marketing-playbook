@@ -6,7 +6,7 @@ A fictional café serves 1,000 eligible customers. Half buy each year and each a
 
 1. Open the [programme charter](../playbook/templates/programme-charter.md) and write down what the cashback should achieve. Use a private copy for any real work.
 2. Follow the [commercial economics section](../playbook/LOYALTY-OPERATING-PLAYBOOK.md#4-commercial-economics). Annual sales are SGD 100,000. Compare SGD 30,000 of baseline contribution with SGD 25,000 after cashback costs.
-3. Use the [decision log](../playbook/templates/decision-log.md) to record what you would need to learn before committing. Compare cashback with leaving the programme unchanged.
+3. Make the call, then write down what would change it. Work through the [café cashback example](examples/cafe-cashback.md) to see the break-even threshold and why higher sales can still lose contribution. Use the [decision log](../playbook/templates/decision-log.md) to record what you would need to learn before committing. Compare cashback with leaving the programme unchanged.
 4. Note what helped or was unclear in the [feedback worksheet](PILOT-FEEDBACK.md). Use fictional or rights-cleared, anonymised material if you later share feedback.
 
 ## Optional AI assistance

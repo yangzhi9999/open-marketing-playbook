@@ -15,6 +15,7 @@ Each path is assigned one applicable project licence for its original material.
 | Paths | Applicable terms |
 |---|---|
 | `playbook/LOYALTY-OPERATING-PLAYBOOK.md` and `playbook/templates/**` | [Creative Commons Attribution 4.0 International](../LICENSES/CC-BY-4.0.txt) |
+| `docs/examples/cafe-cashback.md`, including its "Copy this for another offer" worksheet | [Creative Commons Attribution 4.0 International](../LICENSES/CC-BY-4.0.txt) |
 | `skills/**`, `.agents/skills/**`, `.claude/skills/**` | [Apache License 2.0](../LICENSE), including every skill's Markdown, embedded templates, reference files and examples |
 | `loyaltyos/**`, `tools/**`, `evaluations/**`, `AGENTS.md`, `CLAUDE.md` | Apache 2.0, including the advisory worksheet, code, host adapters, tests, fixtures and historical evaluation protocol |
 | All other project files | Apache 2.0 by default, including general documentation and feedback guidance in `docs/**`, root documentation, `.github/**`, `.gitignore` and `SHA256SUMS` |
